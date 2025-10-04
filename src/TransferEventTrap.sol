@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: UNLICENSED
 pragma solidity ^0.8.12;
 
-import {Trap, EventFilter, EventLog, EventFilterLib} from "drosera-contracts/Trap.sol";
+import {Trap, EventFilter, EventLog, EventFilterLib} from "lib/contracts/src/Trap.sol";
 
 struct CollectOutput {
     uint256 totalTransferAmount;

@@ -1,7 +1,7 @@
 // SPDX-License-Identifier: UNLICENSED
 pragma solidity ^0.8.12;
 
-import {Trap} from "drosera-contracts/Trap.sol";
+import {Trap} from "lib/contracts/src/Trap.sol";
 
 struct CollectOutput {
     string text;

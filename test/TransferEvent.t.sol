@@ -5,7 +5,7 @@ pragma solidity ^0.8.12;
 import "forge-std/Test.sol";
 import "forge-std/Vm.sol";
 import {TransferEventTrap} from "../src/TransferEventTrap.sol";
-import {EventLog} from "drosera-contracts/Trap.sol";
+import {EventLog} from "lib/contracts/src/Trap.sol";
 
 // @notice This is a simple token contract to test the TransferEventTrap. 
 contract Token {
